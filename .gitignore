@@ -1,0 +1,35 @@
+# Build directories
+/build/
+/build-*/
+/cmake-build-*/
+
+# CMake generated files (if generated in source tree)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+Makefile
+
+# Binaries and libs
+/project
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.pdb
+
+# Logs / temp
+*.log
+*.tmp
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Runtime/editor local state
+imgui.ini
